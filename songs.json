@@ -23684,6 +23684,78 @@
    "updatedBy": "pdio",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mx17uyw47lxk",
+   "title": "[IND] FIRMANMU PELITA BAGI KAKIKU",
+   "authors": [
+    "Victor Retraubun"
+   ],
+   "author": "Victor Retraubun",
+   "sections": [
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "Firman-Mu, p'lita bagi kakiku",
+      "Terang bagi jalanku",
+      "Firman-Mu, p'lita bagi kakiku",
+      "Terang bagi jalanku",
+      "Waktu ku bimbang",
+      "Dan hilang jalanku",
+      "Tetaplah Kau di sisiku",
+      "Dan takkan ku takut",
+      "Asal Kau di dekatku",
+      "Besertaku selamanya"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "chorus"
+   ],
+   "slides": [
+    [
+     "Firman-Mu, p'lita bagi kakiku",
+     "Terang bagi jalanku"
+    ],
+    [
+     "Firman-Mu, p'lita bagi kakiku",
+     "Terang bagi jalanku"
+    ],
+    [
+     "Waktu ku bimbang",
+     "Dan hilang jalanku"
+    ],
+    [
+     "Tetaplah Kau di sisiku",
+     "Dan takkan ku takut"
+    ],
+    [
+     "Asal Kau di dekatku",
+     "Besertaku selamanya"
+    ]
+   ],
+   "tags": [
+    "Chorus",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1795919098850,
+   "updatedBy": "Veve",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
