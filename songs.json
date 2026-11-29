@@ -23902,10 +23902,14 @@
     {
      "id": "s_mx17uyw47lxk",
      "ms": 0
+    },
+    {
+     "id": "s_mw6eii0nf2m6",
+     "ms": 0
     }
    ],
-   "updatedAt": 1795919110474,
-   "updatedBy": "Veve"
+   "updatedAt": 1795929953030,
+   "updatedBy": "pdio"
   }
  ],
  "setlist": [
@@ -23944,8 +23948,12 @@
   {
    "id": "s_mx17uyw47lxk",
    "ms": 0
+  },
+  {
+   "id": "s_mw6eii0nf2m6",
+   "ms": 0
   }
  ],
- "setlistAt": 1795919110474,
- "setlistBy": "Veve"
+ "setlistAt": 1795929953030,
+ "setlistBy": "pdio"
 }
