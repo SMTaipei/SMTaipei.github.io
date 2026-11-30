@@ -849,7 +849,7 @@
 
   #pausedBadge {
     position: fixed;
-    bottom: calc(max(12px, env(safe-area-inset-bottom)) + 86px);
+    bottom: calc(max(12px, env(safe-area-inset-bottom)) + var(--bar-h, 88px) + 8px);
     left: 50%;
     transform: translateX(-50%);
     font-size: 14px;
@@ -1124,6 +1124,34 @@
     text-transform: uppercase;
     color: var(--ink-dim);
   }
+  /* −1 and +1 are two targets each: the number nudges the clock, the word
+     under it switches both of them between minutes and seconds. The word is
+     drawn as a pill so it reads as something to press, and turns accent on
+     seconds so the unit can be told apart at a glance. */
+  #controls .step {
+    display: flex;
+    flex-direction: column;
+    min-width: 60px;
+  }
+  #controls .step button { width: 100%; min-width: 0; }
+  #controls .step > button:first-child {
+    height: 40px;
+    border-radius: 20px 20px 8px 8px;
+  }
+  #controls .step .unit-btn { height: 30px; padding: 0 4px; }
+  #controls .step .unit-btn:active { background: transparent; }
+  .unit-btn span {
+    padding: 4px 9px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 10px;
+    line-height: 1;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+  }
+  .unit-btn:active span { background: var(--panel-2); }
+  #controls.unit-sec .unit-btn span { border-color: var(--accent); color: var(--accent); }
   #playBtn {
     background: var(--accent) !important;
     color: #1A1408 !important;
@@ -1160,11 +1188,11 @@
       border-radius: var(--radius);
     }
     /* 1fr equalises the columns, but a min-width would still push one wider. */
-    #controls button { min-width: 0; }
+    #controls button, #controls .step { min-width: 0; }
     #controls #playBtn { min-width: 0 !important; }
-    #controls #minusBtn   { order: 1; }
+    #controls #minusStep  { order: 1; }
     #controls #playBtn    { order: 2; }
-    #controls #plusBtn    { order: 3; }
+    #controls #plusStep   { order: 3; }
     #controls #restartBtn { order: 4; }
     #controls #swapBtn    { order: 5; }
     #controls #flashBtn   { order: 6; }
@@ -1172,7 +1200,7 @@
     /* Without Swap the second row holds only two buttons, so it is split in
        halves instead of leaving the third column empty. */
     body:not(.solo-mode) #controls { grid-template-columns: repeat(6, 1fr); }
-    body:not(.solo-mode) #controls button { grid-column: span 2; }
+    body:not(.solo-mode) #controls > * { grid-column: span 2; }
     body:not(.solo-mode) #controls #restartBtn,
     body:not(.solo-mode) #controls #flashBtn { grid-column: span 3; }
   }
@@ -2932,9 +2960,15 @@ lyric line one</pre>
 
     <div id="controls">
       <button type="button" id="restartBtn">⟲<small>Restart</small></button>
-      <button type="button" id="minusBtn">−1<small>min</small></button>
+      <div class="step" id="minusStep">
+        <button type="button" id="minusBtn">−1</button>
+        <button type="button" class="unit-btn"><span>min</span></button>
+      </div>
       <button type="button" id="playBtn" aria-label="Play or pause">▶</button>
-      <button type="button" id="plusBtn">+1<small>min</small></button>
+      <div class="step" id="plusStep">
+        <button type="button" id="plusBtn">+1</button>
+        <button type="button" class="unit-btn"><span>min</span></button>
+      </div>
       <button type="button" id="swapBtn">⇅<small>Swap</small></button>
       <button type="button" id="flashBtn">⚡<small>Flash</small></button>
     </div>
@@ -6007,8 +6041,28 @@ if ("serviceWorker" in navigator) {
   });
 
   $("restartBtn").addEventListener("click", function () { restartRunItem(null); armTimer(T.totalMs, false); });
-  $("minusBtn").addEventListener("click", function () { adjust(-60000); });
-  $("plusBtn").addEventListener("click", function () { adjust(60000); });
+  // What −1 and +1 are worth. Local to this device and back on minutes at every
+  // launch, so nobody inherits seconds from the last person at the console.
+  var stepMs = 60000;
+  var unitBtns = controlsEl.querySelectorAll(".unit-btn");
+  function setStepUnit(ms) {
+    stepMs = ms;
+    var sec = ms === 1000;
+    controlsEl.classList.toggle("unit-sec", sec);
+    unitBtns.forEach(function (b) {
+      b.firstElementChild.textContent = sec ? "sec" : "min";
+      b.setAttribute("aria-label", sec ? "Seconds. Switch to minutes" : "Minutes. Switch to seconds");
+    });
+    $("minusBtn").setAttribute("aria-label", sec ? "Minus 1 second" : "Minus 1 minute");
+    $("plusBtn").setAttribute("aria-label", sec ? "Plus 1 second" : "Plus 1 minute");
+  }
+  unitBtns.forEach(function (b) {
+    b.addEventListener("click", function () { setStepUnit(stepMs === 1000 ? 60000 : 1000); });
+  });
+  setStepUnit(stepMs);
+
+  $("minusBtn").addEventListener("click", function () { adjust(-stepMs); });
+  $("plusBtn").addEventListener("click", function () { adjust(stepMs); });
   playBtn.addEventListener("click", function () { setPlaying(!T.playing); });
   // ⇅ flips between the countdown and the title. Lyrics is a third mode with
   // its own way in, so this toggle deliberately only knows about these two.
@@ -10172,8 +10226,8 @@ if ("serviceWorker" in navigator) {
     var tag = (e.target.tagName || "").toLowerCase();
     if (tag === "input" || tag === "textarea") return;
     if (e.code === "Space") { e.preventDefault(); setPlaying(!T.playing); }
-    else if (e.key === "ArrowUp") { e.preventDefault(); adjust(60000); }
-    else if (e.key === "ArrowDown") { e.preventDefault(); adjust(-60000); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); adjust(stepMs); }
+    else if (e.key === "ArrowDown") { e.preventDefault(); adjust(-stepMs); }
     else if (e.key === "r" || e.key === "R") { restartRunItem(null); armTimer(T.totalMs, false); }
     else if (e.key === "f" || e.key === "F") { T.flashing = !T.flashing; commit(); }
     else if ((e.key === "s" || e.key === "S") && role === "solo") toggleMessage();
