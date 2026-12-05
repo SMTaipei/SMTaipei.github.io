@@ -23756,6 +23756,106 @@
    "updatedBy": "Veve",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxalbk5l52by",
+   "title": "[IND] SORAKKAN HALELUYA",
+   "authors": [
+    "GMS Live"
+   ],
+   "author": "GMS Live",
+   "sections": [
+    {
+     "key": "verse1",
+     "tag": "Verse1",
+     "lines": [
+      "Masuk gerbang-Nya",
+      "Dengan hati bersyukur",
+      "Halaman-Nya dengan pujian",
+      "Bersyukurlah kepada Tuhan",
+      "Kasih setia-Nya kekal selamanya"
+     ],
+     "notes": []
+    },
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "Sorakkan Haleluya",
+      "Bersukacita dengan nyanyian dan tarian",
+      "Masyhurkan perbuatan-Nya",
+      "S’bab Tuhan baik",
+      "Sampai selama-lamanya"
+     ],
+     "notes": []
+    },
+    {
+     "key": "bridge",
+     "tag": "Bridge",
+     "lines": [
+      "Bersoraklah Haleluya",
+      "Tinggikanlah Yesus Tuhan"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "verse1",
+    "chorus",
+    "bridge"
+   ],
+   "slides": [
+    [
+     "Masuk gerbang-Nya",
+     "Dengan hati bersyukur"
+    ],
+    [
+     "Halaman-Nya dengan pujian",
+     "Bersyukurlah kepada Tuhan"
+    ],
+    [
+     "Kasih setia-Nya kekal selamanya"
+    ],
+    [
+     "Sorakkan Haleluya",
+     "Bersukacita dengan nyanyian dan tarian"
+    ],
+    [
+     "Masyhurkan perbuatan-Nya",
+     "S’bab Tuhan baik"
+    ],
+    [
+     "Sampai selama-lamanya"
+    ],
+    [
+     "Bersoraklah Haleluya",
+     "Tinggikanlah Yesus Tuhan"
+    ]
+   ],
+   "tags": [
+    "Verse1",
+    "",
+    "",
+    "Chorus",
+    "",
+    "",
+    "Bridge"
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1796485903795,
+   "updatedBy": "Veve",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [],
