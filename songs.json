@@ -23856,6 +23856,89 @@
    "updatedBy": "Veve",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxaldsviqiib",
+   "title": "[IND] GITA SORGA BERGEMA",
+   "authors": [
+    "Charles Wesley",
+    "George Whitefield",
+    "Felix Mendelssohn",
+    "William H. Cummings"
+   ],
+   "author": "Charles Wesley, George Whitefield, Felix Mendelssohn, William H. Cummings",
+   "sections": [
+    {
+     "key": "verse",
+     "tag": "Verse",
+     "lines": [
+      "Gita sorga bergema",
+      "Lahir Raja Mulia",
+      "Damai dan sejahtera",
+      "Turun dalam dunia"
+     ],
+     "notes": []
+    },
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "Bangsa-bangsa bangkitlah",
+      "Dan bersoraklah serta",
+      "Permaklumkan kabar baik",
+      "Lahir Kristus t’rang ajaib",
+      "Gita sorga bergema",
+      "Lahir Raja Mulia"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "verse",
+    "chorus"
+   ],
+   "slides": [
+    [
+     "Gita sorga bergema",
+     "Lahir Raja Mulia"
+    ],
+    [
+     "Damai dan sejahtera",
+     "Turun dalam dunia"
+    ],
+    [
+     "Bangsa-bangsa bangkitlah",
+     "Dan bersoraklah serta"
+    ],
+    [
+     "Permaklumkan kabar baik",
+     "Lahir Kristus t’rang ajaib"
+    ],
+    [
+     "Gita sorga bergema",
+     "Lahir Raja Mulia"
+    ]
+   ],
+   "tags": [
+    "Verse",
+    "",
+    "Chorus",
+    "",
+    ""
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1796486008388,
+   "updatedBy": "Veve",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [],
