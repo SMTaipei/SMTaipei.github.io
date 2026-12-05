@@ -24029,8 +24029,16 @@
    "hidden": false
   }
  ],
- "setlists": [],
+ "setlists": [
+  {
+   "id": "sl_mxalgy9gmw2s",
+   "name": "Setlist 5/12",
+   "entries": [],
+   "updatedAt": 1796486155425,
+   "updatedBy": "Veve"
+  }
+ ],
  "setlist": [],
- "setlistAt": 0,
- "setlistBy": ""
+ "setlistAt": 1796486155425,
+ "setlistBy": "Veve"
 }
