@@ -23939,6 +23939,94 @@
    "updatedBy": "Veve",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxalgu08u9a9",
+   "title": "[IND] KESUKAAN YANG CERIA",
+   "authors": [
+    "GMS Live"
+   ],
+   "author": "GMS Live",
+   "sections": [
+    {
+     "key": "verse 1",
+     "tag": "Verse 1",
+     "lines": [
+      "Kesukaan yang ceria,",
+      "hanya ada padamu",
+      "Khalik alam yang setia",
+      "Pohon suka yang teguh"
+     ],
+     "notes": []
+    },
+    {
+     "key": "verse 2",
+     "tag": "Verse 2",
+     "lines": [
+      "T’rangMu menembuskan hati",
+      "Melenyapkan awan g’lap",
+      "Yang mencari mendapati",
+      "Dalam Dikau, t’rang tetap"
+     ],
+     "notes": []
+    },
+    {
+     "key": "tag",
+     "tag": "Tag",
+     "lines": [
+      "Yang mencari mendapati",
+      "Dalam Dikau, t’rang tetap"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "verse 1",
+    "verse 2",
+    "tag"
+   ],
+   "slides": [
+    [
+     "Kesukaan yang ceria,",
+     "hanya ada padamu"
+    ],
+    [
+     "Khalik alam yang setia",
+     "Pohon suka yang teguh"
+    ],
+    [
+     "T’rangMu menembuskan hati",
+     "Melenyapkan awan g’lap"
+    ],
+    [
+     "Yang mencari mendapati",
+     "Dalam Dikau, t’rang tetap"
+    ],
+    [
+     "Yang mencari mendapati",
+     "Dalam Dikau, t’rang tetap"
+    ]
+   ],
+   "tags": [
+    "Verse 1",
+    "",
+    "Verse 2",
+    "",
+    "Tag"
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1796486149843,
+   "updatedBy": "Veve",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [],
