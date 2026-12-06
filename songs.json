@@ -24191,6 +24191,84 @@
    "updatedBy": "doo",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxbhaju639ek",
+   "title": "[IND] LRBIH DALAM LAGI",
+   "authors": [
+    "Robert & Lea Sutanto"
+   ],
+   "author": "Robert & Lea Sutanto",
+   "sections": [
+    {
+     "key": "verse",
+     "tag": "Verse",
+     "lines": [
+      "Satu hal yang ku rindukan ya Tuhan",
+      "Selalu berada didekatMu",
+      "Dengan segenap hati",
+      "Dengan s'genap jiwa",
+      "Kumenanti di hadiratMu"
+     ],
+     "notes": []
+    },
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "Lebih dalam lagi ku rindu Kau Tuhan",
+      "Lebih dari segala yang ada",
+      "Lebih dalam lagi ku cinta Kau Yesus",
+      "Ku mengasihiMu"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "verse",
+    "chorus"
+   ],
+   "slides": [
+    [
+     "Satu hal yang ku rindukan ya Tuhan",
+     "Selalu berada didekatMu"
+    ],
+    [
+     "Dengan segenap hati",
+     "Dengan s'genap jiwa"
+    ],
+    [
+     "Kumenanti di hadiratMu"
+    ],
+    [
+     "Lebih dalam lagi ku rindu Kau Tuhan",
+     "Lebih dari segala yang ada"
+    ],
+    [
+     "Lebih dalam lagi ku cinta Kau Yesus",
+     "Ku mengasihiMu"
+    ]
+   ],
+   "tags": [
+    "Verse",
+    "",
+    "",
+    "Chorus",
+    ""
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1796539617354,
+   "updatedBy": "doo",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
