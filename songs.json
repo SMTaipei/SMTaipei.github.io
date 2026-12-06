@@ -12157,9 +12157,7 @@
     [
      "S'mua kar'na anug'rah-Mu",
      "Hari ini ada",
-     "Bukan kar'na kuatku"
-    ],
-    [
+     "Bukan kar'na kuatku",
      "Namun, kar'na Roh-Mu"
     ],
     [
@@ -12170,27 +12168,23 @@
     [
      "Mengikut Yesus",
      "Itulah kesukaan hatiku",
-     "Kulepas semua hakku untuk"
-    ],
-    [
+     "Kulepas semua hakku untuk",
      "Mengenal kehendak-Nya di hidupku"
     ],
     [
      "Mengiring Yesus",
      "Itulah kekuatan hidupku",
-     "Ku yakin anug'rah-Nya mampu"
+     "Ku yakin anug'rah-Nya mampu",
+     "Jadikanku hamba"
     ],
     [
-     "Jadikanku hamba",
      "Yang berkenan s'lalu"
     ]
    ],
    "tags": [
     "Verse",
-    "",
     "Pre-Chorus",
     "Chorus 1",
-    "",
     "Chorus 2",
     ""
    ],
@@ -12199,14 +12193,12 @@
     "",
     "",
     "",
-    "",
-    "",
     ""
    ],
-   "perSlide": 3,
-   "version": 2,
-   "updatedAt": 1792233290168,
-   "updatedBy": "Sherleen",
+   "perSlide": 4,
+   "version": 3,
+   "updatedAt": 1796521719642,
+   "updatedBy": "doo",
    "lastUsed": 0,
    "hidden": false
   },
