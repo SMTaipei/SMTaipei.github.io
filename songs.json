@@ -24079,10 +24079,14 @@
     {
      "id": "s_mxalgu08u9a9",
      "ms": 0
+    },
+    {
+     "id": "s_mv3ayed3r504",
+     "ms": 0
     }
    ],
-   "updatedAt": 1796486235583,
-   "updatedBy": "Veve"
+   "updatedAt": 1796532717738,
+   "updatedBy": "doo"
   }
  ],
  "setlist": [
@@ -24109,8 +24113,12 @@
   {
    "id": "s_mxalgu08u9a9",
    "ms": 0
+  },
+  {
+   "id": "s_mv3ayed3r504",
+   "ms": 0
   }
  ],
- "setlistAt": 1796486235583,
- "setlistBy": "Veve"
+ "setlistAt": 1796532717738,
+ "setlistBy": "doo"
 }
