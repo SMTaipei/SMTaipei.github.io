@@ -24222,11 +24222,38 @@
       "Ku mengasihiMu"
      ],
      "notes": []
+    },
+    {
+     "key": "verse 2",
+     "tag": "Verse 2",
+     "lines": [
+      "One thing have I desired in my life, Lord",
+      "To thirst and hunger after You alone",
+      "With all my heart and soul",
+      "With all my strength and love",
+      "To worship as Your glory fill this place"
+     ],
+     "notes": []
+    },
+    {
+     "key": "chorus 2",
+     "tag": "Chorus 2",
+     "lines": [
+      "Deeper in love with You",
+      "Deeper in love with You",
+      "I love You more than anything in life",
+      "Deeper in love with You",
+      "Deeper in love with You",
+      "O How I love You, Lord"
+     ],
+     "notes": []
     }
    ],
    "order": [
     "verse",
-    "chorus"
+    "chorus",
+    "verse 2",
+    "chorus 2"
    ],
    "slides": [
     [
@@ -24247,6 +24274,29 @@
     [
      "Lebih dalam lagi ku cinta Kau Yesus",
      "Ku mengasihiMu"
+    ],
+    [
+     "One thing have I desired in my life, Lord",
+     "To thirst and hunger after You alone"
+    ],
+    [
+     "With all my heart and soul",
+     "With all my strength and love"
+    ],
+    [
+     "To worship as Your glory fill this place"
+    ],
+    [
+     "Deeper in love with You",
+     "Deeper in love with You"
+    ],
+    [
+     "I love You more than anything in life",
+     "Deeper in love with You"
+    ],
+    [
+     "Deeper in love with You",
+     "O How I love You, Lord"
     ]
    ],
    "tags": [
@@ -24254,6 +24304,12 @@
     "",
     "",
     "Chorus",
+    "",
+    "Verse 2",
+    "",
+    "",
+    "Chorus 2",
+    "",
     ""
    ],
    "notes": [
@@ -24261,11 +24317,17 @@
     "",
     "",
     "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
     ""
    ],
    "perSlide": 2,
-   "version": 2,
-   "updatedAt": 1796541320583,
+   "version": 3,
+   "updatedAt": 1796541431570,
    "updatedBy": "doo",
    "lastUsed": 0,
    "hidden": false
