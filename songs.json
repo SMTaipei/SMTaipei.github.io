@@ -24049,6 +24049,148 @@
    "updatedBy": "Veve",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxbh8h4ukivw",
+   "title": "[ENG] DEEPER IN LOVE",
+   "authors": [
+    "Don Moen"
+   ],
+   "author": "Don Moen",
+   "sections": [
+    {
+     "key": "verse 1",
+     "tag": "Verse 1",
+     "lines": [
+      "There is a longing",
+      "Only You can fill",
+      "A raging tempest",
+      "Only You can still",
+      "My soul is thirsty Lord",
+      "To know You as I'm known",
+      "Drink from the river",
+      "That flows before Your throne"
+     ],
+     "notes": []
+    },
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "Take me deeper",
+      "Deeper in love with You",
+      "Jesus hold me close in Your embrace",
+      "Take me deeper",
+      "Deeper than I've ever been before",
+      "I just want to love You more and more",
+      "How I long to be deeper in love"
+     ],
+     "notes": []
+    },
+    {
+     "key": "verse 2",
+     "tag": "Verse 2",
+     "lines": [
+      "Sunrise to sunrise",
+      "I will seek Your face",
+      "Drawn by the Spirit",
+      "To the promise of Your grace",
+      "My heart has found in You",
+      "A hope that will abide",
+      "Here in Your presence",
+      "Forever satisfied"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "verse 1",
+    "chorus",
+    "verse 2"
+   ],
+   "slides": [
+    [
+     "There is a longing",
+     "Only You can fill"
+    ],
+    [
+     "A raging tempest",
+     "Only You can still"
+    ],
+    [
+     "My soul is thirsty Lord",
+     "To know You as I'm known"
+    ],
+    [
+     "Drink from the river",
+     "That flows before Your throne"
+    ],
+    [
+     "Take me deeper",
+     "Deeper in love with You"
+    ],
+    [
+     "Jesus hold me close in Your embrace",
+     "Take me deeper"
+    ],
+    [
+     "Deeper than I've ever been before",
+     "I just want to love You more and more"
+    ],
+    [
+     "How I long to be deeper in love"
+    ],
+    [
+     "Sunrise to sunrise",
+     "I will seek Your face"
+    ],
+    [
+     "Drawn by the Spirit",
+     "To the promise of Your grace"
+    ],
+    [
+     "My heart has found in You",
+     "A hope that will abide"
+    ],
+    [
+     "Here in Your presence",
+     "Forever satisfied"
+    ]
+   ],
+   "tags": [
+    "Verse 1",
+    "",
+    "",
+    "",
+    "Chorus",
+    "",
+    "",
+    "",
+    "Verse 2",
+    "",
+    "",
+    ""
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1796539520357,
+   "updatedBy": "doo",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
