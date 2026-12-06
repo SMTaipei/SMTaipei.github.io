@@ -9881,12 +9881,21 @@
       "Ke tahta kasih karuniaMu."
      ],
      "notes": []
+    },
+    {
+     "key": "bridge",
+     "tag": "Bridge",
+     "lines": [
+      "Semua kar'na kasih karunia-Mu"
+     ],
+     "notes": []
     }
    ],
    "order": [
     "verse 1",
     "verse 2",
-    "chorus"
+    "chorus",
+    "bridge"
    ],
    "slides": [
     [
@@ -9923,6 +9932,9 @@
     [
      "Kau angkat diriku dekat",
      "Ke tahta kasih karuniaMu."
+    ],
+    [
+     "Semua kar'na kasih karunia-Mu"
     ]
    ],
    "tags": [
@@ -9934,9 +9946,11 @@
     "",
     "Chorus",
     "",
-    ""
+    "",
+    "Bridge"
    ],
    "notes": [
+    "",
     "",
     "",
     "",
@@ -9948,9 +9962,9 @@
     ""
    ],
    "perSlide": 2,
-   "version": 1,
-   "updatedAt": 1790468653886,
-   "updatedBy": "Owner",
+   "version": 2,
+   "updatedAt": 1796521625888,
+   "updatedBy": "doo",
    "lastUsed": 0,
    "hidden": false
   },
