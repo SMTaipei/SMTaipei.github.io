@@ -12156,44 +12156,64 @@
    "slides": [
     [
      "S'mua kar'na anug'rah-Mu",
-     "Hari ini ada",
+     "Hari ini ada"
+    ],
+    [
      "Bukan kar'na kuatku",
      "Namun, kar'na Roh-Mu"
     ],
     [
      "Kubawa hatiku, penyembahanku",
-     "Ku s'makin berkurang",
+     "Ku s'makin berkurang"
+    ],
+    [
      "Yesus s'makin bertambah"
     ],
     [
      "Mengikut Yesus",
-     "Itulah kesukaan hatiku",
+     "Itulah kesukaan hatiku"
+    ],
+    [
      "Kulepas semua hakku untuk",
      "Mengenal kehendak-Nya di hidupku"
     ],
     [
      "Mengiring Yesus",
-     "Itulah kekuatan hidupku",
+     "Itulah kekuatan hidupku"
+    ],
+    [
      "Ku yakin anug'rah-Nya mampu",
-     "Jadikanku hamba",
+     "Jadikanku hamba"
+    ],
+    [
      "Yang berkenan s'lalu"
     ]
    ],
    "tags": [
     "Verse",
+    "",
     "Pre-Chorus",
+    "",
     "Chorus 1",
-    "Chorus 2"
+    "",
+    "Chorus 2",
+    "",
+    ""
    ],
    "notes": [
     "",
     "",
     "",
+    "",
+    "",
+    "",
+    "",
+    "",
     ""
    ],
-   "perSlide": 5,
-   "version": 4,
-   "updatedAt": 1796521756372,
+   "perSlide": 2,
+   "version": 5,
+   "updatedAt": 1796529230524,
    "updatedBy": "doo",
    "lastUsed": 0,
    "hidden": false
