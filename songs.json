@@ -12175,9 +12175,7 @@
      "Mengiring Yesus",
      "Itulah kekuatan hidupku",
      "Ku yakin anug'rah-Nya mampu",
-     "Jadikanku hamba"
-    ],
-    [
+     "Jadikanku hamba",
      "Yang berkenan s'lalu"
     ]
    ],
@@ -12185,19 +12183,17 @@
     "Verse",
     "Pre-Chorus",
     "Chorus 1",
-    "Chorus 2",
-    ""
+    "Chorus 2"
    ],
    "notes": [
     "",
     "",
     "",
-    "",
     ""
    ],
-   "perSlide": 4,
-   "version": 3,
-   "updatedAt": 1796521719642,
+   "perSlide": 5,
+   "version": 4,
+   "updatedAt": 1796521756372,
    "updatedBy": "doo",
    "lastUsed": 0,
    "hidden": false
