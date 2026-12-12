@@ -24655,6 +24655,44 @@
    "updatedBy": "do",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxk7747gqo32",
+   "title": "[ENG] SCCDD",
+   "authors": [
+    "Alberd Tanoni"
+   ],
+   "author": "Alberd Tanoni",
+   "sections": [
+    {
+     "key": "dfbv",
+     "tag": "dfbv",
+     "lines": [
+      "Grvhug"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "dfbv"
+   ],
+   "slides": [
+    [
+     "Grvhug"
+    ]
+   ],
+   "tags": [
+    "dfbv"
+   ],
+   "notes": [
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1797066843515,
+   "updatedBy": "Joel",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
