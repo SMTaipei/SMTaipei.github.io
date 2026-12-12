@@ -24728,22 +24728,16 @@
    "entries": [],
    "updatedAt": 1797048878360,
    "updatedBy": "do"
-  }
- ],
- "setlist": [
-  {
-   "id": "s_mxk6u0n6n6zo",
-   "ms": 0
   },
   {
-   "id": "s_mxk6yet1fkng",
-   "ms": 0
-  },
-  {
-   "id": "s_mxk74mttfebq",
-   "ms": 0
+   "id": "sl_mxk755k10d1n",
+   "name": "13/12",
+   "entries": [],
+   "updatedAt": 1797066759350,
+   "updatedBy": "Joel"
   }
  ],
- "setlistAt": 1797066745091,
- "setlistBy": "do"
+ "setlist": [],
+ "setlistAt": 1797066759350,
+ "setlistBy": "Joel"
 }
