@@ -24331,6 +24331,146 @@
    "updatedBy": "doo",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxk6u0n6n6zo",
+   "title": "[ENG] JOY TO THE WORLD",
+   "authors": [
+    "isaac watts"
+   ],
+   "author": "isaac watts",
+   "sections": [
+    {
+     "key": "*verse 1*",
+     "tag": "*Verse 1*",
+     "lines": [
+      "Joy to the world! the Lord is come;",
+      "Let earth receive her King;",
+      "Let every heart prepare him room,",
+      "And heaven and nature sing,",
+      "And heaven and nature sing,",
+      "And heaven, and heaven,",
+      "and nature sing."
+     ],
+     "notes": []
+    },
+    {
+     "key": "*verse 2*",
+     "tag": "*Verse 2*",
+     "lines": [
+      "Joy to the world! the Saviour reigns;",
+      "Let men their songs employ;",
+      "While fields and floods, rocks, hills, and plains",
+      "Repeat the sounding joy,",
+      "Repeat the sounding joy,",
+      "Repeat, repeat the sounding joy."
+     ],
+     "notes": []
+    },
+    {
+     "key": "*pre chorus*",
+     "tag": "*Pre Chorus*",
+     "lines": [
+      "Haaa...Haaa....Haaa...."
+     ],
+     "notes": []
+    },
+    {
+     "key": "*verse 3*",
+     "tag": "*Verse 3*",
+     "lines": [
+      "Hai dunia gembiralah",
+      "dan Sambut Rajamu",
+      "Di hatimu terimalah",
+      "Bersama bersyukur",
+      "Bersama bersyukur",
+      "Bersama - sama bersyukur"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "*verse 1*",
+    "*verse 2*",
+    "*pre chorus*",
+    "*verse 3*"
+   ],
+   "slides": [
+    [
+     "Joy to the world! the Lord is come;",
+     "Let earth receive her King;"
+    ],
+    [
+     "Let every heart prepare him room,",
+     "And heaven and nature sing,"
+    ],
+    [
+     "And heaven and nature sing,",
+     "And heaven, and heaven,"
+    ],
+    [
+     "and nature sing."
+    ],
+    [
+     "Joy to the world! the Saviour reigns;",
+     "Let men their songs employ;"
+    ],
+    [
+     "While fields and floods, rocks, hills, and plains",
+     "Repeat the sounding joy,"
+    ],
+    [
+     "Repeat the sounding joy,",
+     "Repeat, repeat the sounding joy."
+    ],
+    [
+     "Haaa...Haaa....Haaa...."
+    ],
+    [
+     "Hai dunia gembiralah",
+     "dan Sambut Rajamu"
+    ],
+    [
+     "Di hatimu terimalah",
+     "Bersama bersyukur"
+    ],
+    [
+     "Bersama bersyukur",
+     "Bersama - sama bersyukur"
+    ]
+   ],
+   "tags": [
+    "*Verse 1*",
+    "",
+    "",
+    "",
+    "*Verse 2*",
+    "",
+    "",
+    "*Pre Chorus*",
+    "*Verse 3*",
+    "",
+    ""
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1797066241183,
+   "updatedBy": "do",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
