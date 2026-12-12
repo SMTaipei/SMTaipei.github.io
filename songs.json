@@ -24609,8 +24609,13 @@
   {
    "id": "sl_mxjwhqslqzh4",
    "name": "Setlist 12/12",
-   "entries": [],
-   "updatedAt": 1797048875496,
+   "entries": [
+    {
+     "id": "s_mxk6u0n6n6zo",
+     "ms": 0
+    }
+   ],
+   "updatedAt": 1797066462849,
    "updatedBy": "do"
   },
   {
@@ -24621,7 +24626,12 @@
    "updatedBy": "do"
   }
  ],
- "setlist": [],
- "setlistAt": 1797048878360,
+ "setlist": [
+  {
+   "id": "s_mxk6u0n6n6zo",
+   "ms": 0
+  }
+ ],
+ "setlistAt": 1797066462849,
  "setlistBy": "do"
 }
