@@ -24628,18 +24628,16 @@
    "entries": [],
    "updatedAt": 1797048878360,
    "updatedBy": "do"
-  }
- ],
- "setlist": [
-  {
-   "id": "s_mxk6u0n6n6zo",
-   "ms": 0
   },
   {
-   "id": "s_mxk6yet1fkng",
-   "ms": 0
+   "id": "sl_mxk74eebugh3",
+   "name": "Setlist 12/12 (3)",
+   "entries": [],
+   "updatedAt": 1797066717542,
+   "updatedBy": "Joel"
   }
  ],
- "setlistAt": 1797066481427,
- "setlistBy": "do"
+ "setlist": [],
+ "setlistAt": 1797066717542,
+ "setlistBy": "Joel"
 }
