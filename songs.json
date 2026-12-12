@@ -24835,9 +24835,13 @@
     {
      "id": "s_muibp1rclxmz",
      "ms": 0
+    },
+    {
+     "id": "s_mxk77hgcw11a",
+     "ms": 0
     }
    ],
-   "updatedAt": 1797066762476,
+   "updatedAt": 1797066895493,
    "updatedBy": "do"
   },
   {
@@ -24878,26 +24882,26 @@
  ],
  "setlist": [
   {
-   "id": "s_mv2c0f98ahe6",
+   "id": "s_mxk6u0n6n6zo",
    "ms": 0
   },
   {
-   "id": "s_mvxb4dcs042n",
+   "id": "s_mxk6yet1fkng",
    "ms": 0
   },
   {
-   "id": "s_mvxbtvyc6pm7",
+   "id": "s_mxk74mttfebq",
    "ms": 0
   },
   {
-   "id": "s_mw5zcwhpz6dm",
+   "id": "s_muibp1rclxmz",
    "ms": 0
   },
   {
-   "id": "s_mv3ayed3r504",
+   "id": "s_mxk77hgcw11a",
    "ms": 0
   }
  ],
- "setlistAt": 1797066857980,
- "setlistBy": "Joel"
+ "setlistAt": 1797066895493,
+ "setlistBy": "do"
 }
