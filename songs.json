@@ -24559,6 +24559,102 @@
    "updatedBy": "do",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxk74mttfebq",
+   "title": "[IND] KU KAN TERBANG",
+   "authors": [
+    "Bastian Panggabean"
+   ],
+   "author": "Bastian Panggabean",
+   "sections": [
+    {
+     "key": "verse",
+     "tag": "Verse",
+     "lines": [
+      "FirmanMu Tuhan p'lita bagi kakiku",
+      "JanjiMu terang bagi jalan-jalanku",
+      "KebenaranMu menuntunku s'tiap hari",
+      "Ku menantikanMu beri kekuatan baru"
+     ],
+     "notes": []
+    },
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "Ku kan terbang tinggi di awan",
+      "BersamaMu dalam kemuliaan",
+      "S'bab FirmanMu teguh menopang",
+      "Ku kan aman dalamMu Tuhan"
+     ],
+     "notes": []
+    },
+    {
+     "key": "bridge",
+     "tag": "Bridge",
+     "lines": [
+      "JalanMu di atas jalan-jalanku",
+      "RancanganMu melebihi rancanganku",
+      "FirmanMu sungguh t'lah membebaskanku",
+      "Berjalan lebih tinggi, berjalan bersamaMu"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "verse",
+    "chorus",
+    "bridge"
+   ],
+   "slides": [
+    [
+     "FirmanMu Tuhan p'lita bagi kakiku",
+     "JanjiMu terang bagi jalan-jalanku"
+    ],
+    [
+     "KebenaranMu menuntunku s'tiap hari",
+     "Ku menantikanMu beri kekuatan baru"
+    ],
+    [
+     "Ku kan terbang tinggi di awan",
+     "BersamaMu dalam kemuliaan"
+    ],
+    [
+     "S'bab FirmanMu teguh menopang",
+     "Ku kan aman dalamMu Tuhan"
+    ],
+    [
+     "JalanMu di atas jalan-jalanku",
+     "RancanganMu melebihi rancanganku"
+    ],
+    [
+     "FirmanMu sungguh t'lah membebaskanku",
+     "Berjalan lebih tinggi, berjalan bersamaMu"
+    ]
+   ],
+   "tags": [
+    "Verse",
+    "",
+    "Chorus",
+    "",
+    "Bridge",
+    ""
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1797066738110,
+   "updatedBy": "do",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
