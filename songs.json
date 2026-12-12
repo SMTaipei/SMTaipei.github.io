@@ -24693,6 +24693,82 @@
    "updatedBy": "Joel",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxk77hgcw11a",
+   "title": "[ENG] YES I LOVE YOU",
+   "authors": [
+    "Jeremy Mantofa"
+   ],
+   "author": "Jeremy Mantofa",
+   "sections": [
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "God, I love You",
+      "Yes, I love You",
+      "Yes, I love You",
+      "More and more",
+      "You have cleansed me",
+      "You have called me",
+      "Now I'm Yours and You are mine"
+     ],
+     "notes": []
+    },
+    {
+     "key": "ending",
+     "tag": "Ending",
+     "lines": [
+      "So I'll live to please Your heart"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "chorus",
+    "ending"
+   ],
+   "slides": [
+    [
+     "God, I love You",
+     "Yes, I love You"
+    ],
+    [
+     "Yes, I love You",
+     "More and more"
+    ],
+    [
+     "You have cleansed me",
+     "You have called me"
+    ],
+    [
+     "Now I'm Yours and You are mine"
+    ],
+    [
+     "So I'll live to please Your heart"
+    ]
+   ],
+   "tags": [
+    "Chorus",
+    "",
+    "",
+    "",
+    "Ending"
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1797066869415,
+   "updatedBy": "do",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
