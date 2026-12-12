@@ -24471,6 +24471,94 @@
    "updatedBy": "do",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxk6yet1fkng",
+   "title": "[IND] DIA TAK PERNAH GAGAL",
+   "authors": [
+    "GMS Live"
+   ],
+   "author": "GMS Live",
+   "sections": [
+    {
+     "key": "verse 1",
+     "tag": "Verse 1",
+     "lines": [
+      "Dia tak pernah gagal",
+      "Kar'na Dia Allah",
+      "Dia tak pernah lalai",
+      "Dia jamin firman-Nya"
+     ],
+     "notes": []
+    },
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "S'bab Dia Allah",
+      "Raja s'gala raja",
+      "Kekuatanku, perisaiku, dan gunung batuku",
+      "Bersoraklah, puji, sembah Dia",
+      "Yesusku, Raja mulia",
+      "Yesusku, Allah perkasa",
+      "Yesusku, Allah pemenang",
+      "Yesus Raja"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "verse 1",
+    "chorus"
+   ],
+   "slides": [
+    [
+     "Dia tak pernah gagal",
+     "Kar'na Dia Allah"
+    ],
+    [
+     "Dia tak pernah lalai",
+     "Dia jamin firman-Nya"
+    ],
+    [
+     "S'bab Dia Allah",
+     "Raja s'gala raja"
+    ],
+    [
+     "Kekuatanku, perisaiku, dan gunung batuku",
+     "Bersoraklah, puji, sembah Dia"
+    ],
+    [
+     "Yesusku, Raja mulia",
+     "Yesusku, Allah perkasa"
+    ],
+    [
+     "Yesusku, Allah pemenang",
+     "Yesus Raja"
+    ]
+   ],
+   "tags": [
+    "Verse 1",
+    "",
+    "Chorus",
+    "",
+    "",
+    ""
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1797066446405,
+   "updatedBy": "do",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
