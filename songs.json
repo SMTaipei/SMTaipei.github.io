@@ -24377,46 +24377,16 @@
    ],
    "updatedAt": 1796541336222,
    "updatedBy": "doo"
+  },
+  {
+   "id": "sl_mxjwhqslqzh4",
+   "name": "Setlist 12/12",
+   "entries": [],
+   "updatedAt": 1797048875496,
+   "updatedBy": "do"
   }
  ],
- "setlist": [
-  {
-   "id": "s_mxalbk5l52by",
-   "ms": 0
-  },
-  {
-   "id": "s_mxaldsviqiib",
-   "ms": 0
-  },
-  {
-   "id": "s_mw6dtt18arwf",
-   "ms": 0
-  },
-  {
-   "id": "s_muj2t0jkzsru",
-   "ms": 0
-  },
-  {
-   "id": "s_mvc9d9wgvqne",
-   "ms": 0
-  },
-  {
-   "id": "s_mxalgu08u9a9",
-   "ms": 0
-  },
-  {
-   "id": "s_mv3ayed3r504",
-   "ms": 0
-  },
-  {
-   "id": "s_mxbhaju639ek",
-   "ms": 0
-  },
-  {
-   "id": "s_mxbh8h4ukivw",
-   "ms": 0
-  }
- ],
- "setlistAt": 1796541336222,
- "setlistBy": "doo"
+ "setlist": [],
+ "setlistAt": 1797048875496,
+ "setlistBy": "do"
 }
