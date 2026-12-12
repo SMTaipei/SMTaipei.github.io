@@ -24713,9 +24713,13 @@
     {
      "id": "s_mxk6yet1fkng",
      "ms": 0
+    },
+    {
+     "id": "s_mxk74mttfebq",
+     "ms": 0
     }
    ],
-   "updatedAt": 1797066481427,
+   "updatedAt": 1797066745091,
    "updatedBy": "do"
   },
   {
@@ -24740,7 +24744,20 @@
    "updatedBy": "Joel"
   }
  ],
- "setlist": [],
- "setlistAt": 1797066733997,
- "setlistBy": "Joel"
+ "setlist": [
+  {
+   "id": "s_mxk6u0n6n6zo",
+   "ms": 0
+  },
+  {
+   "id": "s_mxk6yet1fkng",
+   "ms": 0
+  },
+  {
+   "id": "s_mxk74mttfebq",
+   "ms": 0
+  }
+ ],
+ "setlistAt": 1797066745091,
+ "setlistBy": "do"
 }
