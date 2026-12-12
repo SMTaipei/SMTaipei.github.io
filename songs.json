@@ -24736,29 +24736,46 @@
   {
    "id": "sl_mxk755k10d1n",
    "name": "13/12",
-   "entries": [],
-   "updatedAt": 1797066759350,
+   "entries": [
+    {
+     "id": "s_mv2c0f98ahe6",
+     "ms": 0
+    },
+    {
+     "id": "s_mvxb4dcs042n",
+     "ms": 0
+    },
+    {
+     "id": "s_mvxbtvyc6pm7",
+     "ms": 0
+    },
+    {
+     "id": "s_mw5zcwhpz6dm",
+     "ms": 0
+    }
+   ],
+   "updatedAt": 1797066773653,
    "updatedBy": "Joel"
   }
  ],
  "setlist": [
   {
-   "id": "s_mxk6u0n6n6zo",
+   "id": "s_mv2c0f98ahe6",
    "ms": 0
   },
   {
-   "id": "s_mxk6yet1fkng",
+   "id": "s_mvxb4dcs042n",
    "ms": 0
   },
   {
-   "id": "s_mxk74mttfebq",
+   "id": "s_mvxbtvyc6pm7",
    "ms": 0
   },
   {
-   "id": "s_muibp1rclxmz",
+   "id": "s_mw5zcwhpz6dm",
    "ms": 0
   }
  ],
- "setlistAt": 1797066762476,
- "setlistBy": "do"
+ "setlistAt": 1797066773653,
+ "setlistBy": "Joel"
 }
