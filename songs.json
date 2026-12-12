@@ -24387,13 +24387,27 @@
       "Bersama - sama bersyukur"
      ],
      "notes": []
+    },
+    {
+     "key": "*verse 3 eng*",
+     "tag": "*Verse 3 ENG*",
+     "lines": [
+      "He rules the world with truth and grace",
+      "and makes the nations prove",
+      "the glories of His righteousness",
+      "And wonders of His love,",
+      "And wonders of His love,",
+      "And wonders, wonders, of His love"
+     ],
+     "notes": []
     }
    ],
    "order": [
     "*verse 1*",
     "*verse 2*",
     "*pre chorus*",
-    "*verse 3*"
+    "*verse 3*",
+    "*verse 3 eng*"
    ],
    "slides": [
     [
@@ -24437,6 +24451,18 @@
     [
      "Bersama bersyukur",
      "Bersama - sama bersyukur"
+    ],
+    [
+     "He rules the world with truth and grace",
+     "and makes the nations prove"
+    ],
+    [
+     "the glories of His righteousness",
+     "And wonders of His love,"
+    ],
+    [
+     "And wonders of His love,",
+     "And wonders, wonders, of His love"
     ]
    ],
    "tags": [
@@ -24449,6 +24475,9 @@
     "",
     "*Pre Chorus*",
     "*Verse 3*",
+    "",
+    "",
+    "*Verse 3 ENG*",
     "",
     ""
    ],
@@ -24463,11 +24492,14 @@
     "",
     "",
     "",
+    "",
+    "",
+    "",
     ""
    ],
    "perSlide": 2,
-   "version": 1,
-   "updatedAt": 1797066241183,
+   "version": 2,
+   "updatedAt": 1797070400175,
    "updatedBy": "do",
    "lastUsed": 0,
    "hidden": false
