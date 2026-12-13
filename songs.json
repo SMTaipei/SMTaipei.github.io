@@ -24913,6 +24913,86 @@
    "updatedBy": "do",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxl6gyn66dd9",
+   "title": "[IND] YESUS YANG KUANDALKAN",
+   "authors": [
+    "franky"
+   ],
+   "author": "franky",
+   "sections": [
+    {
+     "key": "verse",
+     "tag": "Verse",
+     "lines": [
+      "Kuperlu Engkau Yesus",
+      "Haus jiwaku menantikanMu",
+      "Kupercaya Kau penuh",
+      "Pengharapanku di dalamMu"
+     ],
+     "notes": []
+    },
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "Yesus hanya Kau yang kuandalkan",
+      "Melebihi siapapun juga",
+      "Yesus hanya Kau yang kupercaya",
+      "Di setiap waktu",
+      "Tiada lain yang kuandalkan",
+      "Selain Kau Yesus"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "verse",
+    "chorus"
+   ],
+   "slides": [
+    [
+     "Kuperlu Engkau Yesus",
+     "Haus jiwaku menantikanMu"
+    ],
+    [
+     "Kupercaya Kau penuh",
+     "Pengharapanku di dalamMu"
+    ],
+    [
+     "Yesus hanya Kau yang kuandalkan",
+     "Melebihi siapapun juga"
+    ],
+    [
+     "Yesus hanya Kau yang kupercaya",
+     "Di setiap waktu"
+    ],
+    [
+     "Tiada lain yang kuandalkan",
+     "Selain Kau Yesus"
+    ]
+   ],
+   "tags": [
+    "Verse",
+    "",
+    "Chorus",
+    "",
+    ""
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1797126100090,
+   "updatedBy": "do",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
