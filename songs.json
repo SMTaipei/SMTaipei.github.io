@@ -24993,6 +24993,46 @@
    "updatedBy": "do",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxl7mjbe0mx6",
+   "title": "[IND] AYAT TERJEMAHAN BARU",
+   "authors": [
+    "BIBLE"
+   ],
+   "author": "BIBLE",
+   "sections": [
+    {
+     "key": "_1",
+     "tag": "",
+     "lines": [
+      "1. Sesudah Yesus dilahirkan di Betlehem di tanah Yudea pada zaman raja Herodes, datanglah orang-orang majus dari Timur ke Yerusalem",
+      "2. dan bertanya-tanya: ”Di manakah Dia, raja orang Yahudi yang baru dilahirkan itu? Kami telah melihat bintang-Nya di Timur dan kami datang untuk menyembah Dia.”"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "_1"
+   ],
+   "slides": [
+    [
+     "1. Sesudah Yesus dilahirkan di Betlehem di tanah Yudea pada zaman raja Herodes, datanglah orang-orang majus dari Timur ke Yerusalem",
+     "2. dan bertanya-tanya: ”Di manakah Dia, raja orang Yahudi yang baru dilahirkan itu? Kami telah melihat bintang-Nya di Timur dan kami datang untuk menyembah Dia.”"
+    ]
+   ],
+   "tags": [
+    ""
+   ],
+   "notes": [
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1797128039352,
+   "updatedBy": "do",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
