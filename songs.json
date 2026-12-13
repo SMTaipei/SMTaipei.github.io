@@ -25433,6 +25433,102 @@
    "updatedBy": "do",
    "lastUsed": 0,
    "hidden": false
+  },
+  {
+   "id": "s_mxlecotbkpwc",
+   "title": "[IND] MENYENANGKANMU",
+   "authors": [
+    "Regina Pangkerego"
+   ],
+   "author": "Regina Pangkerego",
+   "sections": [
+    {
+     "key": "verse 1",
+     "tag": "Verse 1",
+     "lines": [
+      "Tuhan ku mau menyenangkanMu",
+      "Tuhan bentuklah hati ini",
+      "jadi bejana untuk hormatMu",
+      "cemerlang bagai emas murni"
+     ],
+     "notes": []
+    },
+    {
+     "key": "verse 2",
+     "tag": "Verse 2",
+     "lines": [
+      "Tuhan ku serahkan hatiku",
+      "semua kuberikan padaMu",
+      "kuduskan hingga tulus selalu",
+      "agar aku menyenangkanMu"
+     ],
+     "notes": []
+    },
+    {
+     "key": "chorus",
+     "tag": "Chorus",
+     "lines": [
+      "MenyenangkanMu , senangkanMu",
+      "hanya itu kerinduanku",
+      "menyenangkanMu , senangkan hatiMu",
+      "hanya itu kerinduanku"
+     ],
+     "notes": []
+    }
+   ],
+   "order": [
+    "verse 1",
+    "verse 2",
+    "chorus"
+   ],
+   "slides": [
+    [
+     "Tuhan ku mau menyenangkanMu",
+     "Tuhan bentuklah hati ini"
+    ],
+    [
+     "jadi bejana untuk hormatMu",
+     "cemerlang bagai emas murni"
+    ],
+    [
+     "Tuhan ku serahkan hatiku",
+     "semua kuberikan padaMu"
+    ],
+    [
+     "kuduskan hingga tulus selalu",
+     "agar aku menyenangkanMu"
+    ],
+    [
+     "MenyenangkanMu , senangkanMu",
+     "hanya itu kerinduanku"
+    ],
+    [
+     "menyenangkanMu , senangkan hatiMu",
+     "hanya itu kerinduanku"
+    ]
+   ],
+   "tags": [
+    "Verse 1",
+    "",
+    "Verse 2",
+    "",
+    "Chorus",
+    ""
+   ],
+   "notes": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "perSlide": 2,
+   "version": 1,
+   "updatedAt": 1797139337271,
+   "updatedBy": "do",
+   "lastUsed": 0,
+   "hidden": false
   }
  ],
  "setlists": [
