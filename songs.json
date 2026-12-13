@@ -25147,16 +25147,42 @@
    ],
    "updatedAt": 1797066857980,
    "updatedBy": "Joel"
-  },
-  {
-   "id": "sl_mxl8po3mvd99",
-   "name": "Setlist 13/12",
-   "entries": [],
-   "updatedAt": 1797129871462,
-   "updatedBy": "do"
   }
  ],
- "setlist": [],
- "setlistAt": 1797129871462,
+ "setlist": [
+  {
+   "id": "s_mxk6u0n6n6zo",
+   "ms": 0
+  },
+  {
+   "id": "s_mwlydxne1l6a",
+   "ms": 0
+  },
+  {
+   "id": "s_mxk6yet1fkng",
+   "ms": 0
+  },
+  {
+   "id": "s_mxk74mttfebq",
+   "ms": 0
+  },
+  {
+   "id": "s_mxk7e3wgiwkk",
+   "ms": 0
+  },
+  {
+   "id": "s_muibp1rclxmz",
+   "ms": 0
+  },
+  {
+   "id": "s_mxk77hgcw11a",
+   "ms": 0
+  },
+  {
+   "id": "s_mxl6gyn66dd9",
+   "ms": 0
+  }
+ ],
+ "setlistAt": 1797126110287,
  "setlistBy": "do"
 }
